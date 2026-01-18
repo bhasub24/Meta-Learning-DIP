@@ -1,0 +1,10 @@
+venv/
+figs/
+dip_subspace/basis_calcium.pt
+dip_subspace/weights_full_ckpts/
+dip_subspace/traj_out/
+logs/
+dip_subspace/dip_with_gn/
+Just_DIP/
+model/__pycache__
+dip_gradient_mapper/plots
